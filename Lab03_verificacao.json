@@ -1,0 +1,103 @@
+{
+  "laboratorio": 3,
+  "metodo": "Verificação numérica complementar; nenhuma nota de ouvinte gerada.",
+  "audios": [
+    {
+      "arquivo": "11j70Q4RPfv4tmjZbkdp7muEK8HWKTZpv__est4.wav",
+      "sha256": "ce42e8d6c43174679610399cd17e4318c58acd43360f4a8ec2a6e8c5b66ca6cc",
+      "bytes": 32856,
+      "fs": 44100,
+      "quadros": 4096,
+      "canais": 2,
+      "dtype_scipy": "float32",
+      "duracao_s": 0.09287981859410431,
+      "rms_dbfs": [
+        -56.01317979106763,
+        -26.488119993304075
+      ],
+      "pico_amostra_dbfs": [
+        -44.4196741759625,
+        -10.204530202031638
+      ],
+      "amostras_nos_limites": null,
+      "avisos": [
+        "Chunk (non-data) not understood, skipping it."
+      ]
+    },
+    {
+      "arquivo": "15DX8c2IZCq1WB3l1HHIWg3eXXCdUFOgo__estaÃ§Ã£o 4.wav",
+      "sha256": "c7f3ac0074bf548c2a3919ca887674b3995356d6708e02410cd493df1e4b978e",
+      "bytes": 6070094,
+      "fs": 48000,
+      "quadros": 1517504,
+      "canais": 2,
+      "dtype_scipy": "int16",
+      "duracao_s": 31.61466666666667,
+      "rms_dbfs": [
+        -18.556761084883284,
+        -21.311243766743814
+      ],
+      "pico_amostra_dbfs": [
+        -1.2362116067872724,
+        -2.5366742801652475
+      ],
+      "amostras_nos_limites": [
+        0,
+        0
+      ],
+      "avisos": [],
+      "entropia_original_bit_amostra": 13.49454970199368,
+      "entropia_residual_bit_amostra": 10.703915690906914,
+      "reconstrucao_exata": true
+    },
+    {
+      "arquivo": "1F9UHcvjMwQ2im6n3HLRrPVs5YATM7yoC__estÃ§Ã£o 1.wav",
+      "sha256": "8544750e70c6f1da55026749b87b1f4368982a234581d7a6af71ba5aa9676756",
+      "bytes": 1630818,
+      "fs": 44100,
+      "quadros": 815387,
+      "canais": 1,
+      "dtype_scipy": "int16",
+      "duracao_s": 18.48950113378685,
+      "rms_dbfs": [
+        -19.776001337777267
+      ],
+      "pico_amostra_dbfs": [
+        -6.0195396887268195
+      ],
+      "amostras_nos_limites": [
+        0
+      ],
+      "avisos": [],
+      "entropia_original_bit_amostra": 12.403939010235177,
+      "entropia_residual_bit_amostra": 8.632878784802125,
+      "reconstrucao_exata": true
+    },
+    {
+      "arquivo": "1NHff-mKbDUo0fnfppzbhk7XgB3MUkm8A__EstaÃ§Ã£o 4.wav",
+      "sha256": "b26ad38e4193a4c64fb42c7a50d9bf6cd08876e74544625cc377d9ceffbb1566",
+      "bytes": 5685070,
+      "fs": 44100,
+      "quadros": 1421248,
+      "canais": 2,
+      "dtype_scipy": "int16",
+      "duracao_s": 32.22784580498866,
+      "rms_dbfs": [
+        -19.053658917562927,
+        -20.988677518549075
+      ],
+      "pico_amostra_dbfs": [
+        -1.5486000582678952,
+        -3.2792568902001333
+      ],
+      "amostras_nos_limites": [
+        0,
+        0
+      ],
+      "avisos": [],
+      "entropia_original_bit_amostra": 13.459908324226358,
+      "entropia_residual_bit_amostra": 10.811932281143172,
+      "reconstrucao_exata": true
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "laboratorio": 2,
+  "metodo": "Verificação numérica complementar; nenhuma nota de ouvinte gerada.",
+  "audios": [
+    {
+      "arquivo": "21_flautaSolo.wav",
+      "sha256": "5c7f2eb15819e59f60242b2d7baec53927d1c8347ef23b18b71a293cadea16e6",
+      "bytes": 2419436,
+      "fs": 44100,
+      "quadros": 604800,
+      "canais": 2,
+      "dtype_scipy": "int16",
+      "duracao_s": 13.714285714285714,
+      "rms_dbfs": [
+        -23.28162256324422,
+        -22.252271420878337
+      ],
+      "pico_amostra_dbfs": [
+        -9.308367451826326,
+        -7.828701121446206
+      ],
+      "amostras_nos_limites": [
+        0,
+        0
+      ],
+      "avisos": [
+        "Chunk (non-data) not understood, skipping it."
+      ],
+      "entropia_original_bit_amostra": 12.965700887655707,
+      "entropia_residual_bit_amostra": 9.643436848383615,
+      "reconstrucao_exata": true
+    },
+    {
+      "arquivo": "22_HeavyMetal.wav",
+      "sha256": "9add27e02a7cf488549e9fce95987ac30a344b0dda002332d7708bdb11360cc3",
+      "bytes": 2052276,
+      "fs": 44100,
+      "quadros": 513020,
+      "canais": 2,
+      "dtype_scipy": "int16",
+      "duracao_s": 11.633106575963719,
+      "rms_dbfs": [
+        -14.011991762167394,
+        -13.933024494610214
+      ],
+      "pico_amostra_dbfs": [
+        0.0,
+        0.0
+      ],
+      "amostras_nos_limites": [
+        5,
+        4
+      ],
+      "avisos": [
+        "Chunk (non-data) not understood, skipping it."
+      ],
+      "entropia_original_bit_amostra": 14.473634542014295,
+      "entropia_residual_bit_amostra": 12.65532835706808,
+      "reconstrucao_exata": true
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "23_desenhovetorial.png",
+      "sha256": "003df274b0b19376ac21c846e0ecd114c2cefa5198e8eb9b14fa3cf4ef0ff9bf",
+      "bytes": 21183,
+      "shape": [
+        512,
+        512,
+        4
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixel_centro_bgr": [
+        252,
+        112,
+        112,
+        255
+      ],
+      "entropia_residual_float32": 0.21403200085657498,
+      "entropia_original_inteiros": 2.41198780046956,
+      "entropia_residual_inteiros": 0.20167568497788022,
+      "residuos_nulos_pct": 98.74143600463867,
+      "verificacao_algebrica": true
+    },
+    {
+      "arquivo": "24_floresta.png",
+      "sha256": "6450bb41822f058fec95ff3d19016c7c50f7ae86fbd098451bd39373c4eacece",
+      "bytes": 2749831,
+      "shape": [
+        1024,
+        1024,
+        4
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        255,
+        253,
+        251,
+        255
+      ],
+      "pixel_centro_bgr": [
+        243,
+        254,
+        255,
+        255
+      ],
+      "entropia_residual_float32": 6.193201604374803,
+      "entropia_original_inteiros": 6.590263139521924,
+      "entropia_residual_inteiros": 5.3246526384629975,
+      "residuos_nulos_pct": 28.957748413085938,
+      "verificacao_algebrica": true
+    },
+    {
+      "arquivo": "73_pixelimg.png",
+      "sha256": "69f007ff8d07ff45875bc918cf6a366f91513f891751eb0aceb65ef47e34d959",
+      "bytes": 180,
+      "shape": [
+        65,
+        65,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        0,
+        0,
+        0
+      ],
+      "pixel_centro_bgr": [
+        0,
+        0,
+        255
+      ],
+      "entropia_residual_float32": 0.0034095989951213527,
+      "entropia_original_inteiros": 0.001189138955039258,
+      "entropia_residual_inteiros": 0.0034095989951213527,
+      "residuos_nulos_pct": 99.97633136094674,
+      "verificacao_algebrica": true
+    },
+    {
+      "arquivo": "74_ruido.png",
+      "sha256": "92e40a4e7693b2b70cb70c18e7c4c88e1b0cb0cb94c45430557f25f6743a62cc",
+      "bytes": 387951,
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        198,
+        198,
+        198
+      ],
+      "pixel_centro_bgr": [
+        33,
+        33,
+        33
+      ],
+      "entropia_residual_float32": 9.15107830378621,
+      "entropia_original_inteiros": 7.732065427493685,
+      "entropia_residual_inteiros": 8.033512581941242,
+      "residuos_nulos_pct": 0.60577392578125,
+      "verificacao_algebrica": true
+    }
+  ]
+}

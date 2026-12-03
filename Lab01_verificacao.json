@@ -1,0 +1,400 @@
+{
+  "laboratorio": 1,
+  "metodo": "Verificação numérica complementar; nenhuma nota de ouvinte gerada.",
+  "audios": [
+    {
+      "arquivo": "tom1k_8k.wav",
+      "sha256": "1981f2043fff34ae4e08bc34d1f2d0cf95299f61e1062d356ae46436e394525b",
+      "bytes": 92652,
+      "fs": 8000,
+      "quadros": 23152,
+      "canais": 2,
+      "dtype_scipy": "int16",
+      "duracao_s": 2.894,
+      "rms_dbfs": [
+        -13.541285925072193,
+        -13.541283056617207
+      ],
+      "pico_amostra_dbfs": [
+        -2.5640504720478727,
+        -2.5640504720478727
+      ],
+      "amostras_nos_limites": [
+        0,
+        0
+      ],
+      "avisos": [],
+      "entropia_original_bit_amostra": 14.130466754286708,
+      "entropia_residual_bit_amostra": 14.089201374075405,
+      "reconstrucao_exata": true
+    },
+    {
+      "arquivo": "tom440_10_44k.wav",
+      "sha256": "1f85f675c342feef23fd71e1b2527f1b5a679b047efbdfd3834e83302bce0aa9",
+      "bytes": 546456,
+      "fs": 44100,
+      "quadros": 136603,
+      "canais": 2,
+      "dtype_scipy": "int16",
+      "duracao_s": 3.097573696145125,
+      "rms_dbfs": [
+        -6.920919362741898,
+        -6.963804739122519
+      ],
+      "pico_amostra_dbfs": [
+        -0.0865785681868845,
+        -0.11957165714338755
+      ],
+      "amostras_nos_limites": [
+        0,
+        0
+      ],
+      "avisos": [],
+      "entropia_original_bit_amostra": 15.549625208043343,
+      "entropia_residual_bit_amostra": 12.263544767232055,
+      "reconstrucao_exata": true
+    },
+    {
+      "arquivo": "tom440_44k.wav",
+      "sha256": "dec25ad1411f027c868d1603a1412b1ac43ee38137e7ffac8c1dbf2195722a8a",
+      "bytes": 546456,
+      "fs": 44100,
+      "quadros": 136603,
+      "canais": 2,
+      "dtype_scipy": "int16",
+      "duracao_s": 3.097573696145125,
+      "rms_dbfs": [
+        -5.888701112357584,
+        -5.928633575900974
+      ],
+      "pico_amostra_dbfs": [
+        -0.6301244133859679,
+        -0.6686871701801249
+      ],
+      "amostras_nos_limites": [
+        0,
+        0
+      ],
+      "avisos": [],
+      "entropia_original_bit_amostra": 15.541448322336606,
+      "entropia_residual_bit_amostra": 11.679936474086027,
+      "reconstrucao_exata": true
+    },
+    {
+      "arquivo": "tom440_8k.wav",
+      "sha256": "864621ce45273a16bf7c7fa251d900e12291afc8487959305636214928128ca6",
+      "bytes": 99168,
+      "fs": 8000,
+      "quadros": 24781,
+      "canais": 2,
+      "dtype_scipy": "int16",
+      "duracao_s": 3.097625,
+      "rms_dbfs": [
+        -6.666667521255373,
+        -6.707094587304451
+      ],
+      "pico_amostra_dbfs": [
+        -0.00026507636037961915,
+        -0.00026507636037961915
+      ],
+      "amostras_nos_limites": [
+        23,
+        22
+      ],
+      "avisos": [],
+      "entropia_original_bit_amostra": 14.799429142623161,
+      "entropia_residual_bit_amostra": 14.348079013713466,
+      "reconstrucao_exata": true
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "01_cor_uniforme.bmp",
+      "sha256": "9f4f6b8e84efc59a5f4ff98c9d12c880a9af72e8ea5357ce61e1adf588a22e46",
+      "bytes": 196662,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        210,
+        120,
+        40
+      ],
+      "pixel_centro_bgr": [
+        210,
+        120,
+        40
+      ]
+    },
+    {
+      "arquivo": "01_cor_uniforme.png",
+      "sha256": "7a85ef9435178b4637e4831993ed3b1f826a30132735ef9e0496827ebf2c1116",
+      "bytes": 566,
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": 106,
+      "pixel_centro_bgr": 106
+    },
+    {
+      "arquivo": "01_cor_uniforme.ppm",
+      "sha256": "98afee635faaa5633b0a10e02a575533ee083286d265a8cacc3f02d17d1f349a",
+      "bytes": 196623,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        210,
+        120,
+        40
+      ],
+      "pixel_centro_bgr": [
+        210,
+        120,
+        40
+      ]
+    },
+    {
+      "arquivo": "04_gradiente_radial.bmp",
+      "sha256": "25e7ae242bd16591139e09b32de9ca79db433f5ba900b398c74202742aae228e",
+      "bytes": 196662,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        255,
+        0,
+        0
+      ],
+      "pixel_centro_bgr": [
+        0,
+        178,
+        255
+      ]
+    },
+    {
+      "arquivo": "04_gradiente_radial.png",
+      "sha256": "491eb1ebc0c122201c273ed30518750a604d91ba2123e237f9765b20f754d7f0",
+      "bytes": 9699,
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": 29,
+      "pixel_centro_bgr": 181
+    },
+    {
+      "arquivo": "04_gradiente_radial.ppm",
+      "sha256": "0ab37b4c60e9fe0559f80020f74a7c1cd34ae7d8861a4c6fe447c012362c6084",
+      "bytes": 196623,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        255,
+        0,
+        0
+      ],
+      "pixel_centro_bgr": [
+        0,
+        178,
+        255
+      ]
+    },
+    {
+      "arquivo": "05_xadrez.bmp",
+      "sha256": "8a01eb6ed35e34d8521f6d216ba3f3d3287f2fca6529bc85867e67e1beb5cf52",
+      "bytes": 196662,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        100,
+        255,
+        0
+      ],
+      "pixel_centro_bgr": [
+        100,
+        255,
+        0
+      ]
+    },
+    {
+      "arquivo": "05_xadrez.png",
+      "sha256": "4bed2c1c091d6e178e213f359c996200b2a1b84e2827dfe85759e759d0a8c359",
+      "bytes": 610,
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": 161,
+      "pixel_centro_bgr": 161
+    },
+    {
+      "arquivo": "05_xadrez.ppm",
+      "sha256": "9ab62e040a6bbf471e79fa85b581fe4cddf56dd6cd262b7065a291c3e3abb2ce",
+      "bytes": 196623,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        100,
+        255,
+        0
+      ],
+      "pixel_centro_bgr": [
+        100,
+        255,
+        0
+      ]
+    },
+    {
+      "arquivo": "08_ruido_aleatorio.bmp",
+      "sha256": "b2dfc36af2c368a303cebee521f0d4c51199caf0347bec406e27776db0d4829d",
+      "bytes": 196662,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        225,
+        220,
+        102
+      ],
+      "pixel_centro_bgr": [
+        55,
+        128,
+        62
+      ]
+    },
+    {
+      "arquivo": "08_ruido_aleatorio.png",
+      "sha256": "cbc49c48eb8ab3c8d9e766b551938e459b4b087fc0ea488c769ad60a22b56100",
+      "bytes": 65691,
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": 185,
+      "pixel_centro_bgr": 100
+    },
+    {
+      "arquivo": "08_ruido_aleatorio.ppm",
+      "sha256": "d0a20226a16a8229446e025182f0094ba9a6807ffd8e9703bc0dbc93f0f25d35",
+      "bytes": 196623,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        225,
+        220,
+        102
+      ],
+      "pixel_centro_bgr": [
+        55,
+        128,
+        62
+      ]
+    },
+    {
+      "arquivo": "14_cena_sintetica.bmp",
+      "sha256": "4dcb44026bc8e3e6e760825edcc0d0c6672b1e0456745d49b1ffc5f55082f629",
+      "bytes": 196662,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        240,
+        245,
+        245
+      ],
+      "pixel_centro_bgr": [
+        125,
+        115,
+        100
+      ]
+    },
+    {
+      "arquivo": "14_cena_sintetica.png",
+      "sha256": "d3037247ba54ed8df8bafd319887236dd3ae53d0a93fc82a3919a1fb1f90080d",
+      "bytes": 1446,
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": 244,
+      "pixel_centro_bgr": 112
+    },
+    {
+      "arquivo": "14_cena_sintetica.ppm",
+      "sha256": "260e08332a2679e0e897554f953b1f5be4ea011d4e4838ebb5d3d98433e23069",
+      "bytes": 196623,
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "pixel_topo_bgr": [
+        240,
+        245,
+        245
+      ],
+      "pixel_centro_bgr": [
+        125,
+        115,
+        100
+      ]
+    }
+  ],
+  "igualdade_bmp_ppm": {
+    "01_cor_uniforme": true,
+    "04_gradiente_radial": true,
+    "05_xadrez": true,
+    "08_ruido_aleatorio": true,
+    "14_cena_sintetica": true
+  },
+  "modelo_pcm16": {
+    "passo": 3.0517578125e-05,
+    "erro_maximo": 1.52587890625e-05,
+    "erro_rms_uniforme": 8.809665972742094e-06,
+    "amostras_por_periodo": {
+      "440Hz_44100": 100.22727272727273,
+      "440Hz_8000": 18.181818181818183,
+      "1000Hz_8000": 8
+    },
+    "observacao": "Limites teóricos; o erro de quantização real requer referência anterior ao quantizador."
+  }
+}

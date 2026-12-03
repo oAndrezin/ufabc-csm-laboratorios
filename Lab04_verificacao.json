@@ -1,0 +1,105 @@
+{
+  "laboratorio": 4,
+  "metodo": "Verificação numérica complementar; nenhuma nota de ouvinte gerada.",
+  "medidas_imagem": [
+    {
+      "grupo": "G3",
+      "imagem": "G3_1792104950.png",
+      "q_ffmpeg": "2",
+      "bytes_original": "482308",
+      "bytes_jpeg": "111558",
+      "reducao_pct": "76.87",
+      "arquivo_jpeg": "G3_1792104950_q2.jpg",
+      "reducao_recalculada": 76.86996690911202,
+      "arredondamento_confere": true
+    },
+    {
+      "grupo": "G3",
+      "imagem": "G3_1792104950.png",
+      "q_ffmpeg": "20",
+      "bytes_original": "482308",
+      "bytes_jpeg": "23614",
+      "reducao_pct": "95.1",
+      "arquivo_jpeg": "G3_1792104950_q20.jpg",
+      "reducao_recalculada": 95.10395846637418,
+      "arredondamento_confere": true
+    },
+    {
+      "grupo": "G3",
+      "imagem": "G3_1792104950.png",
+      "q_ffmpeg": "31",
+      "bytes_original": "482308",
+      "bytes_jpeg": "19175",
+      "reducao_pct": "96.02",
+      "arquivo_jpeg": "G3_1792104950_q31.jpg",
+      "reducao_recalculada": 96.02432470537498,
+      "arredondamento_confere": true
+    },
+    {
+      "grupo": "G3",
+      "imagem": "Mascote_1792104550.png",
+      "q_ffmpeg": "2",
+      "bytes_original": "437620",
+      "bytes_jpeg": "86216",
+      "reducao_pct": "80.3",
+      "arquivo_jpeg": "Mascote_1792104550_q2.jpg",
+      "reducao_recalculada": 80.29888944746584,
+      "arredondamento_confere": true
+    },
+    {
+      "grupo": "G3",
+      "imagem": "Mascote_1792104550.png",
+      "q_ffmpeg": "20",
+      "bytes_original": "437620",
+      "bytes_jpeg": "17845",
+      "reducao_pct": "95.92",
+      "arquivo_jpeg": "Mascote_1792104550_q20.jpg",
+      "reducao_recalculada": 95.92226132260866,
+      "arredondamento_confere": true
+    },
+    {
+      "grupo": "G3",
+      "imagem": "Mascote_1792104550.png",
+      "q_ffmpeg": "31",
+      "bytes_original": "437620",
+      "bytes_jpeg": "14920",
+      "reducao_pct": "96.59",
+      "arquivo_jpeg": "Mascote_1792104550_q31.jpg",
+      "reducao_recalculada": 96.59064942187285,
+      "arredondamento_confere": true
+    }
+  ],
+  "avaliacao_G4": [
+    {
+      "grupo_avaliador": "G3",
+      "grupo_produtor": "G4",
+      "avaliador": "A1",
+      "imagem_original": "G4_1792105170.png",
+      "par": "P01",
+      "diferenca_0_3": "0",
+      "q_ffmpeg": "31",
+      "original_lado": "B"
+    },
+    {
+      "grupo_avaliador": "G3",
+      "grupo_produtor": "G4",
+      "avaliador": "A1",
+      "imagem_original": "G4_1792105170.png",
+      "par": "P02",
+      "diferenca_0_3": "3",
+      "q_ffmpeg": "20",
+      "original_lado": "B"
+    },
+    {
+      "grupo_avaliador": "G3",
+      "grupo_produtor": "G4",
+      "avaliador": "A1",
+      "imagem_original": "G4_1792105170.png",
+      "par": "P03",
+      "diferenca_0_3": "2",
+      "q_ffmpeg": "2",
+      "original_lado": "A"
+    }
+  ],
+  "limites": "Uma resposta A1 por par. CSVs individuais de áudio não disponíveis; estatísticas de áudio do site não foram recalculadas."
+}
